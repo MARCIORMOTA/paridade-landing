@@ -1,0 +1,1593 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paridade · Auditoria Gratuita de Seguro Auto</title>
+  <meta name="description" content="Mande sua apólice ou foto do contrato no WhatsApp. Receba um diagnóstico técnico independente em até 30 minutos. Gratuito, sem cadastro." />
+
+  <!-- META PIXEL HERE -->
+
+  <!-- GA4 PLACEHOLDER HERE -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:   #0A1F3D;
+      --gold:   #D4A84A;
+      --white:  #FFFFFF;
+      --blue-light: #B5D4F4;
+      --gray-bg: #F5F7FA;
+      --navy-dark: #061429;
+      --text-on-light: #0A1F3D;
+      --amber: #E07B39;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      color: var(--text-on-light);
+      background: var(--white);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── HEADER ── */
+    .site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: var(--navy);
+      padding: 0 24px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(181,212,244,0.12);
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-family: 'Fraunces', serif;
+      font-size: 21px;
+      font-weight: 500;
+      color: var(--white);
+      letter-spacing: -0.015em;
+      text-decoration: none;
+    }
+    .logo-mark {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, var(--gold) 0%, #B8902E 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 0 0 1px rgba(212,168,74,0.25), 0 4px 12px rgba(212,168,74,0.18);
+    }
+    .logo-mark svg { display: block; }
+    .logo-text {
+      font-family: 'Fraunces', serif;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      line-height: 1;
+    }
+    .header-badge {
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--blue-light);
+      letter-spacing: 0.04em;
+      opacity: 0.8;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--navy);
+      min-height: 100vh;
+      padding-top: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-inner {
+      max-width: 760px;
+      width: 100%;
+      padding: 64px 24px 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(212,168,74,0.15);
+      border: 1px solid rgba(212,168,74,0.35);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 14px;
+      border-radius: 100px;
+      letter-spacing: 0.03em;
+      margin-bottom: 28px;
+    }
+    .hero-badge-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--gold);
+      border-radius: 50%;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 5vw, 46px);
+      font-weight: 500;
+      color: var(--white);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      max-width: 680px;
+      text-wrap: pretty;
+      margin-bottom: 20px;
+    }
+    .hero-subtitle {
+      font-size: clamp(16px, 2.2vw, 18px);
+      color: var(--blue-light);
+      line-height: 1.6;
+      max-width: 540px;
+      margin-bottom: 36px;
+    }
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      padding: 16px 32px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 150ms ease, transform 150ms ease;
+      letter-spacing: -0.01em;
+    }
+    .btn-whatsapp:hover { background: #c49a3e; transform: translateY(-1px); }
+    .btn-whatsapp svg { flex-shrink: 0; }
+    .hero-cta-note {
+      font-size: 12px;
+      color: var(--blue-light);
+      margin-top: 12px;
+      opacity: 0.75;
+    }
+    .hero-stats {
+      margin-top: 48px;
+      width: 100%;
+      max-width: 640px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      border: 1px solid rgba(181,212,244,0.18);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .hero-stat {
+      padding: 20px 16px;
+      text-align: center;
+      border-right: 1px solid rgba(181,212,244,0.18);
+    }
+    .hero-stat:last-child { border-right: none; }
+    .hero-stat-value {
+      font-size: clamp(18px, 3vw, 22px);
+      font-weight: 600;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 4px;
+      letter-spacing: -0.02em;
+    }
+    .hero-stat-label {
+      font-size: 11px;
+      color: var(--blue-light);
+      line-height: 1.4;
+      opacity: 0.8;
+    }
+
+    /* ── INSURERS STRIP ── */
+    .insurers-strip {
+      background: var(--gray-bg);
+      padding: 20px 24px;
+      text-align: center;
+      border-bottom: 1px solid #E8ECF2;
+    }
+    .insurers-label {
+      font-size: 11px;
+      color: #8898B0;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .insurers-list {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 24px 32px;
+    }
+    .insurer-name {
+      font-size: 13px;
+      font-weight: 500;
+      color: #8898B0;
+      letter-spacing: 0.01em;
+    }
+
+    /* ── SECTION COMMONS ── */
+    section { width: 100%; }
+    .section-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 80px 24px;
+    }
+    .section-title {
+      font-size: clamp(22px, 3.5vw, 34px);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      text-wrap: pretty;
+      margin-bottom: 16px;
+    }
+    .section-subtitle {
+      font-size: 16px;
+      line-height: 1.65;
+      max-width: 560px;
+      opacity: 0.75;
+    }
+
+    /* ── PROBLEMA ── */
+    .problem-section { background: var(--white); }
+    .problem-section .section-title { color: var(--navy); max-width: 760px; }
+    .problem-eyebrow, .how-eyebrow, .diagnosis-eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .problem-intro, .how-intro {
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--navy);
+      opacity: 0.72;
+      max-width: 620px;
+      margin-top: 12px;
+    }
+    .problem-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+      margin-top: 48px;
+      background: #E8ECF2;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .problem-card {
+      background: var(--white);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .problem-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--gold);
+      background: rgba(212,168,74,0.12);
+      padding: 4px 10px;
+      border-radius: 100px;
+      letter-spacing: 0.04em;
+    }
+    .problem-card-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+      line-height: 1.3;
+    }
+    .problem-desc {
+      font-size: 14px;
+      color: var(--navy);
+      line-height: 1.65;
+      opacity: 0.75;
+    }
+    .problem-close {
+      margin-top: 40px;
+      font-size: 16px;
+      color: var(--navy);
+      line-height: 1.7;
+      max-width: 680px;
+      border-left: 3px solid var(--gold);
+      padding-left: 20px;
+    }
+
+    /* ── HOW STEP TIME ── */
+    .how-step-time {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--navy);
+      opacity: 0.55;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    /* ── DIAGNOSES STACK ── */
+    .diagnoses-stack {
+      margin-top: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 56px;
+    }
+    .diagnosis-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+    .diagnosis-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 540px;
+      width: 100%;
+    }
+    .diagnosis-meta-tag {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+    .diagnosis-meta-profile {
+      font-size: 13px;
+      color: var(--navy);
+      opacity: 0.7;
+    }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials-section { background: var(--gray-bg); }
+    .testimonials-section .section-title { color: var(--navy); max-width: 720px; }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 48px;
+    }
+    .testimonial-card {
+      background: var(--white);
+      border: 1px solid #E8ECF2;
+      border-radius: 12px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .testimonial-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #E8ECF2;
+    }
+    .testimonial-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+    .testimonial-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .testimonial-role {
+      font-size: 12px;
+      color: var(--navy);
+      opacity: 0.6;
+      margin-top: 2px;
+    }
+    .testimonial-before, .testimonial-after {
+      font-size: 13px;
+      color: var(--navy);
+      line-height: 1.6;
+      opacity: 0.8;
+    }
+    .testimonial-before strong { color: var(--navy); opacity: 1; font-weight: 600; }
+    .testimonial-after strong { color: var(--navy); opacity: 1; font-weight: 600; }
+    .testimonial-result {
+      margin-top: auto;
+      align-self: flex-start;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      background: rgba(212,168,74,0.18);
+      padding: 6px 12px;
+      border-radius: 6px;
+      letter-spacing: -0.01em;
+    }
+    @media (max-width: 768px) {
+      .testimonials-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ── COMO FUNCIONA ── */
+    .how-section { background: var(--gray-bg); }
+    .how-section .section-title { color: var(--navy); }
+    .how-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .how-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      border: 1px solid #E8ECF2;
+    }
+    .how-step-num {
+      font-size: 40px;
+      font-weight: 600;
+      color: var(--gold);
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+    .how-step-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+    .how-step-desc {
+      font-size: 14px;
+      color: var(--navy);
+      line-height: 1.65;
+      opacity: 0.72;
+    }
+    .how-cta {
+      margin-top: 40px;
+      text-align: center;
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--navy);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 2px;
+      transition: opacity 150ms ease;
+    }
+    .btn-secondary:hover { opacity: 0.7; }
+
+    /* ── DIAGNÓSTICO REAL ── */
+    .diagnosis-section { background: var(--white); }
+    .diagnosis-section .section-title { color: var(--navy); }
+    .diagnosis-section .section-subtitle { color: var(--navy); opacity: 0.65; margin-top: 8px; }
+    .diagnosis-wrapper {
+      margin-top: 48px;
+      display: flex;
+      justify-content: center;
+    }
+    .whatsapp-mock {
+      width: 100%;
+      max-width: 540px;
+      background: #ECE5DD;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 40px rgba(10,31,61,0.12);
+    }
+    .wapp-header {
+      background: #075E54;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .wapp-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+      flex-shrink: 0;
+    }
+    .wapp-name { font-size: 15px; font-weight: 500; color: #fff; }
+    .wapp-status { font-size: 11px; color: rgba(255,255,255,0.7); }
+    .wapp-body { padding: 20px 16px; display: flex; flex-direction: column; gap: 10px; }
+    .wapp-bubble {
+      background: var(--white);
+      border-radius: 0 12px 12px 12px;
+      padding: 16px 18px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+      max-width: 100%;
+    }
+    .wapp-bubble-label {
+      font-size: 11px;
+      font-weight: 500;
+      color: #075E54;
+      margin-bottom: 10px;
+      letter-spacing: 0.03em;
+    }
+    .diag-header {
+      font-size: 12px;
+      color: #8898B0;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .diag-score-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #E8ECF2;
+    }
+    .diag-score-num {
+      font-size: 52px;
+      font-weight: 600;
+      color: var(--amber);
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+    .diag-score-info { display: flex; flex-direction: column; gap: 2px; }
+    .diag-score-tag {
+      font-size: 11px;
+      font-weight: 500;
+      background: rgba(224,123,57,0.12);
+      color: var(--amber);
+      padding: 2px 8px;
+      border-radius: 100px;
+      display: inline-block;
+    }
+    .diag-score-desc {
+      font-size: 13px;
+      color: var(--navy);
+      line-height: 1.5;
+      margin-top: 4px;
+      opacity: 0.8;
+    }
+    .diag-summary {
+      font-size: 13px;
+      color: var(--navy);
+      background: rgba(181,212,244,0.2);
+      border-radius: 8px;
+      padding: 10px 12px;
+      line-height: 1.5;
+      margin-bottom: 14px;
+      border-left: 3px solid var(--blue-light);
+    }
+    .diag-list-title {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .diag-list-title.pos { color: #18A058; }
+    .diag-list-title.neg { color: var(--amber); }
+    .diag-list { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .diag-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--navy);
+      line-height: 1.45;
+    }
+    .diag-icon { flex-shrink: 0; margin-top: 1px; }
+    .diag-rec {
+      background: rgba(181,212,244,0.25);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--navy);
+      line-height: 1.5;
+      border: 1px solid rgba(181,212,244,0.5);
+    }
+    .diag-rec strong { color: #075E54; }
+    .diag-rec-cta {
+      display: block;
+      margin-top: 10px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--navy);
+      text-decoration: none;
+      border: 1px solid var(--navy);
+      border-radius: 6px;
+      padding: 8px 14px;
+      text-align: center;
+      transition: background 150ms ease;
+    }
+    .diag-rec-cta:hover { background: rgba(10,31,61,0.06); }
+
+    /* ── POR QUE CONFIAR ── */
+    .trust-section { background: var(--navy); }
+    .trust-section .section-title { color: var(--white); }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+      margin-top: 48px;
+      background: rgba(181,212,244,0.08);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .trust-card {
+      background: rgba(255,255,255,0.04);
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .trust-icon {
+      width: 36px;
+      height: 36px;
+      color: var(--gold);
+    }
+    .trust-card-title {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--white);
+      letter-spacing: -0.01em;
+    }
+    .trust-card-desc {
+      font-size: 14px;
+      color: var(--blue-light);
+      line-height: 1.65;
+      opacity: 0.85;
+    }
+
+    /* ── FAQ ── */
+    .faq-section { background: var(--white); }
+    .faq-section .section-title { color: var(--navy); }
+    .faq-list {
+      margin-top: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      border: 1px solid #E8ECF2;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .faq-item {
+      border-bottom: 1px solid #E8ECF2;
+    }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 24px;
+      text-align: left;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--navy);
+      transition: background 150ms ease;
+    }
+    .faq-question:hover { background: var(--gray-bg); }
+    .faq-question[aria-expanded="true"] { background: var(--gray-bg); }
+    .faq-chevron {
+      flex-shrink: 0;
+      width: 18px;
+      height: 18px;
+      color: var(--gold);
+      transition: transform 200ms ease;
+    }
+    .faq-question[aria-expanded="true"] .faq-chevron { transform: rotate(180deg); }
+    .faq-answer {
+      overflow: hidden;
+      max-height: 0;
+      transition: max-height 280ms ease, padding 280ms ease;
+    }
+    .faq-answer.open { max-height: 300px; }
+    .faq-answer-inner {
+      padding: 0 24px 20px;
+      font-size: 14px;
+      color: var(--navy);
+      line-height: 1.7;
+      opacity: 0.75;
+    }
+
+    /* ── CTA FINAL ── */
+    .cta-final { background: var(--gold); }
+    .cta-final .section-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 88px 24px;
+      gap: 0;
+    }
+    .cta-final .section-title {
+      color: var(--navy);
+      max-width: 560px;
+      margin-bottom: 16px;
+    }
+    .cta-final-sub {
+      font-size: 18px;
+      color: var(--navy);
+      opacity: 0.75;
+      margin-bottom: 36px;
+      max-width: 420px;
+      line-height: 1.5;
+    }
+    .btn-whatsapp-dark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--navy);
+      color: var(--white);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      padding: 16px 32px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 150ms ease, transform 150ms ease;
+      letter-spacing: -0.01em;
+    }
+    .btn-whatsapp-dark:hover { background: #061429; transform: translateY(-1px); }
+
+    /* ── FOOTER ── */
+    .footer { background: var(--navy-dark); }
+    .footer .section-inner {
+      padding: 56px 24px 32px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(181,212,244,0.1);
+    }
+    .footer-col-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 14px;
+      letter-spacing: -0.01em;
+    }
+    .footer-col-text {
+      font-size: 13px;
+      color: var(--blue-light);
+      line-height: 1.7;
+      opacity: 0.75;
+    }
+    .footer-link {
+      display: block;
+      font-size: 13px;
+      color: var(--blue-light);
+      text-decoration: none;
+      opacity: 0.75;
+      margin-bottom: 8px;
+      transition: opacity 150ms ease;
+    }
+    .footer-link:hover { opacity: 1; }
+    .footer-copy {
+      padding-top: 24px;
+      font-size: 12px;
+      color: var(--blue-light);
+      opacity: 0.45;
+      text-align: center;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .problem-grid { grid-template-columns: 1fr; }
+      .how-steps { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .hero-stats { grid-template-columns: 1fr; }
+      .hero-stat { border-right: none; border-bottom: 1px solid rgba(181,212,244,0.18); }
+      .hero-stat:last-child { border-bottom: none; }
+      .section-inner { padding: 56px 20px; }
+    }
+
+    @media (max-width: 480px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero-inner { padding: 48px 20px 40px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header" role="banner">
+  <a href="#" class="logo" aria-label="Paridade — ir para o topo">
+    <span class="logo-mark" aria-hidden="true">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+        <path d="M2 4h6.5a2.5 2.5 0 010 5H4" stroke="#0A1F3D" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M4 2v10" stroke="#0A1F3D" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+    </span>
+    <span class="logo-text">Paridade</span>
+  </a>
+  <span class="header-badge">Em conformidade com a SUSEP</span>
+</header>
+
+<!-- HERO -->
+<section class="hero" aria-label="Apresentação">
+  <div class="hero-inner">
+    <span class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      Auditoria gratuita · Resposta em 30 minutos
+    </span>
+    <h1>Descubra em 5 minutos se você está pagando caro no seu seguro auto.</h1>
+    <p class="hero-subtitle">Mande sua apólice ou uma foto do contrato pelo WhatsApp e receba um diagnóstico técnico completo. Sem custo. Sem cadastro. Sem compromisso.</p>
+    <a href="https://wa.me/5511999999999?text=Oi%2C%20vim%20do%20site%20e%20quero%20auditoria%20da%20minha%20ap%C3%B3lice%20de%20auto"
+       class="btn-whatsapp"
+       target="_blank"
+       rel="noopener"
+       id="cta-hero"
+       aria-label="Auditar minha apólice grátis via WhatsApp">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M10 1.5C5.306 1.5 1.5 5.306 1.5 10c0 1.5.398 2.908 1.093 4.124L1.5 18.5l4.5-1.082A8.462 8.462 0 0010 18.5c4.694 0 8.5-3.806 8.5-8.5S14.694 1.5 10 1.5z" fill="#fff" fill-opacity="0.2" stroke="#fff" stroke-width="1.2"/>
+        <path d="M7.5 7c-.2.4-.4 1.1.3 1.8l.2.2c.5.5 1.1 1.2 1.6 1.5.5.3 1.2.7 1.6.8l.2.1c.9.3 1.4-.1 1.7-.4l.2-.2c.3-.3.3-.8 0-1.1l-1-.9c-.3-.3-.7-.3-1 0l-.2.2c-.1.1-.3.1-.4 0C9.7 8.5 9 7.8 8.8 7.6c-.1-.1-.1-.3 0-.4l.2-.2c.3-.3.3-.7 0-1l-.9-1C7.8 6.7 7.3 6.7 7 7l-.2.2-.3-.2z" fill="#fff"/>
+      </svg>
+      Auditar minha apólice grátis
+    </a>
+    <p class="hero-cta-note">Resposta em até 30 min · Sem ligação · 100% via WhatsApp</p>
+
+    <div class="hero-stats" role="list">
+      <div class="hero-stat" role="listitem">
+        <span class="hero-stat-value">R$ 1.847</span>
+        <span class="hero-stat-label">economia média por ano</span>
+      </div>
+      <div class="hero-stat" role="listitem">
+        <span class="hero-stat-value">+200</span>
+        <span class="hero-stat-label">apólices auditadas</span>
+      </div>
+      <div class="hero-stat" role="listitem">
+        <span class="hero-stat-value">5 min</span>
+        <span class="hero-stat-label">para mandar o PDF</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSURERS STRIP -->
+<div class="insurers-strip" aria-label="Seguradoras que auditamos">
+  <p class="insurers-label">Auditamos apólices de</p>
+  <div class="insurers-list">
+    <span class="insurer-name">Porto Seguro</span>
+    <span class="insurer-name">Itaú Seguros</span>
+    <span class="insurer-name">Bradesco Auto</span>
+    <span class="insurer-name">Allianz</span>
+    <span class="insurer-name">SulAmérica</span>
+    <span class="insurer-name">Tokio Marine</span>
+    <span class="insurer-name">Liberty</span>
+  </div>
+</div>
+
+<!-- O PROBLEMA -->
+<section class="problem-section" aria-labelledby="problem-title">
+  <div class="section-inner">
+    <span class="problem-eyebrow">Por que uma auditoria independente</span>
+    <h2 class="section-title" id="problem-title">O mercado de seguros é complexo. E essa complexidade tem custo para o segurado.</h2>
+    <p class="problem-intro">A maioria dos consumidores assina a renovação sem comparar e sem revisar cláusulas. O resultado é previsível: pode haver cobertura subdimensionada para o perfil real, prêmio acima da mediana de mercado e exclusões que só aparecem na hora do sinistro. Uma auditoria técnica reduz esse risco antes da próxima renovação.</p>
+
+    <div class="problem-grid" role="list">
+      <div class="problem-card" role="listitem">
+        <span class="problem-tag">Preço</span>
+        <h3 class="problem-card-title">Você pode estar pagando acima da mediana</h3>
+        <p class="problem-desc">O prêmio do mesmo seguro pode variar de 30% a 80% entre seguradoras para o mesmo perfil. Menos de 25% dos segurados recotam na renovação.</p>
+      </div>
+      <div class="problem-card" role="listitem">
+        <span class="problem-tag">Cobertura</span>
+        <h3 class="problem-card-title">A cobertura pode estar subdimensionada</h3>
+        <p class="problem-desc">Coberturas de terceiros e de danos morais frequentemente estão abaixo do recomendado para o perfil patrimonial e familiar do segurado.</p>
+      </div>
+      <div class="problem-card" role="listitem">
+        <span class="problem-tag">Cláusulas</span>
+        <h3 class="problem-card-title">Restrições que só aparecem no sinistro</h3>
+        <p class="problem-desc">Exclusões contratuais, franquias acima da prática de mercado e limites geográficos podem comprometer a cobertura no momento em que você mais precisa.</p>
+      </div>
+      <div class="problem-card" role="listitem">
+        <span class="problem-tag">Renovação</span>
+        <h3 class="problem-card-title">Renovação automática sem análise</h3>
+        <p class="problem-desc">A renovação sem revisão técnica perpetua eventuais desvios de preço e gaps de cobertura ao longo de vários anos.</p>
+      </div>
+    </div>
+    <p class="problem-close">Uma auditoria técnica gratuita identifica esses pontos antes da próxima renovação. Você recebe o diagnóstico no WhatsApp e decide o que fazer com ele.</p>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="how-section" aria-labelledby="how-title">
+  <div class="section-inner">
+    <span class="how-eyebrow">Simples e direto</span>
+    <h2 class="section-title" id="how-title">4 passos. Zero burocracia.</h2>
+    <p class="how-intro">Tudo pelo WhatsApp. Sem baixar app. Sem criar conta. Sem formulário infinito.</p>
+    <div class="how-steps">
+      <article class="how-card">
+        <span class="how-step-num">01</span>
+        <h3 class="how-step-title">Mande sua apólice</h3>
+        <p class="how-step-desc">Envie o PDF — ou só uma foto do contrato — pelo WhatsApp. Auto, vida, residencial ou PME. Simples assim.</p>
+        <span class="how-step-time">30 segundos</span>
+      </article>
+      <article class="how-card">
+        <span class="how-step-num">02</span>
+        <h3 class="how-step-title">IA + atuários analisam</h3>
+        <p class="how-step-desc">Nosso motor atuarial analisa cobertura, preço, cláusulas e compara com milhares de apólices reais do mercado. Em conformidade com a SUSEP.</p>
+        <span class="how-step-time">3–5 minutos</span>
+      </article>
+      <article class="how-card">
+        <span class="how-step-num">03</span>
+        <h3 class="how-step-title">Receba o diagnóstico</h3>
+        <p class="how-step-desc">Score de 0 a 100, pontos positivos, pontos de atenção e uma recomendação clara: manter, renegociar ou portar.</p>
+        <span class="how-step-time">Direto no WhatsApp</span>
+      </article>
+      <article class="how-card">
+        <span class="how-step-num">04</span>
+        <h3 class="how-step-title">Decida sem pressão</h3>
+        <p class="how-step-desc">Se você quiser ajustar a apólice ou cotar uma alternativa, a Paridade conduz o processo. Se preferir manter, ok — a auditoria continua gratuita.</p>
+        <span class="how-step-time">Você decide</span>
+      </article>
+    </div>
+    <div class="how-cta">
+      <a href="https://wa.me/5511999999999?text=Oi%2C%20vim%20do%20site%20e%20quero%20auditoria%20da%20minha%20ap%C3%B3lice%20de%20auto"
+         class="btn-whatsapp"
+         target="_blank"
+         rel="noopener"
+         id="cta-how"
+         aria-label="Começar minha auditoria grátis via WhatsApp">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M10 1.5C5.306 1.5 1.5 5.306 1.5 10c0 1.5.398 2.908 1.093 4.124L1.5 18.5l4.5-1.082A8.462 8.462 0 0010 18.5c4.694 0 8.5-3.806 8.5-8.5S14.694 1.5 10 1.5z" fill="#0A1F3D" fill-opacity="0.15" stroke="#0A1F3D" stroke-width="1.2"/>
+          <path d="M7.5 7c-.2.4-.4 1.1.3 1.8l.2.2c.5.5 1.1 1.2 1.6 1.5.5.3 1.2.7 1.6.8l.2.1c.9.3 1.4-.1 1.7-.4l.2-.2c.3-.3.3-.8 0-1.1l-1-.9c-.3-.3-.7-.3-1 0l-.2.2c-.1.1-.3.1-.4 0C9.7 8.5 9 7.8 8.8 7.6c-.1-.1-.1-.3 0-.4l.2-.2c.3-.3.3-.7 0-1l-.9-1C7.8 6.7 7.3 6.7 7 7l-.2.2-.3-.2z" fill="#0A1F3D"/>
+        </svg>
+        Começar minha auditoria grátis
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- DIAGNÓSTICO REAL -->
+<section class="diagnosis-section" aria-labelledby="diagnosis-title">
+  <div class="section-inner">
+    <span class="diagnosis-eyebrow">Diagnósticos reais</span>
+    <h2 class="section-title" id="diagnosis-title">Três casos. Três recomendações diferentes.</h2>
+    <p class="section-subtitle">Quando a apólice está bem desenhada, recomendamos manter. Quando não está, apontamos onde está o problema. Os três exemplos abaixo (anonimizados) mostram o tipo de análise que você recebe no WhatsApp.</p>
+    <div id="diagnoses-root"></div>
+  </div>
+</section>
+
+<!-- POR QUE CONFIAR -->
+<section class="trust-section" aria-labelledby="trust-title">
+  <div class="section-inner">
+    <h2 class="section-title" id="trust-title">Não é mais um chatbot de seguro.</h2>
+    <div class="trust-grid">
+      <article class="trust-card">
+        <svg class="trust-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="6" y="4" width="24" height="28" rx="2" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M11 14h14M11 19h10M11 24h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <h3 class="trust-card-title">Análise técnica de verdade</h3>
+        <p class="trust-card-desc">Profissionais vinculados a universidades públicas brasileiras e metodologia atuarial proprietária, em conformidade com a SUSEP. Análise técnica de verdade, não um template genérico de chatbot.</p>
+      </article>
+      <article class="trust-card">
+        <svg class="trust-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M18 5l2.5 7.5H28l-6.5 5 2.5 7.5L18 21l-6 4 2.5-7.5L9 12.5h7.5L18 5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        </svg>
+        <h3 class="trust-card-title">Independente das seguradoras</h3>
+        <p class="trust-card-desc">A Paridade não tem volume comprometido com nenhuma seguradora específica. Recomendamos o que é melhor pra você — mesmo que isso signifique ficar onde você está.</p>
+      </article>
+      <article class="trust-card">
+        <svg class="trust-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="12" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M14 18l3 3 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3 class="trust-card-title">Auditoria gratuita, sempre</h3>
+        <p class="trust-card-desc">Você não paga pela análise. A gente só monetiza se você decidir portar para uma opção melhor — e mesmo aí, é a seguradora que paga, não você.</p>
+      </article>
+      <article class="trust-card">
+        <svg class="trust-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="8" y="6" width="20" height="24" rx="3" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M13 18l3 3 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M13 12h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <h3 class="trust-card-title">Tudo via WhatsApp</h3>
+        <p class="trust-card-desc">Sem app pra baixar, sem cadastro, sem ligação. PDF ou foto do contrato. Você manda, recebe o diagnóstico. Se quiser cotar, a gente cota.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" aria-labelledby="testimonials-title">
+  <div class="section-inner">
+    <span class="problem-eyebrow">Casos reais</span>
+    <h2 class="section-title" id="testimonials-title">Eles descobriram que estavam perdendo dinheiro.</h2>
+    <div class="testimonials-grid">
+      <article class="testimonial-card">
+        <div class="testimonial-head">
+          <div class="testimonial-avatar">T</div>
+          <div>
+            <div class="testimonial-name">Tiago, 34</div>
+            <div class="testimonial-role">São Paulo</div>
+          </div>
+        </div>
+        <p class="testimonial-before"><strong>Antes:</strong> pagava R$ 4.200/ano em auto há 5 anos sem recotar.</p>
+        <p class="testimonial-after"><strong>Depois:</strong> economia de R$ 1.100/ano + cobertura de vida que estava subdimensionada, corrigida.</p>
+        <span class="testimonial-result">− R$ 1.100 / ano</span>
+      </article>
+      <article class="testimonial-card">
+        <div class="testimonial-head">
+          <div class="testimonial-avatar">L</div>
+          <div>
+            <div class="testimonial-name">Luciana, 28</div>
+            <div class="testimonial-role">Curitiba</div>
+          </div>
+        </div>
+        <p class="testimonial-before"><strong>Antes:</strong> não sabia quais seguros precisava nem por onde começar.</p>
+        <p class="testimonial-after"><strong>Depois:</strong> vida, residencial e auto dimensionados e contratados sem pressão.</p>
+        <span class="testimonial-result">Proteção completa</span>
+      </article>
+      <article class="testimonial-card">
+        <div class="testimonial-head">
+          <div class="testimonial-avatar">M</div>
+          <div>
+            <div class="testimonial-name">Marcelo, 41</div>
+            <div class="testimonial-role">Cliente há 2 anos</div>
+          </div>
+        </div>
+        <p class="testimonial-before"><strong>Antes:</strong> achava o preço justo por nunca ter tido sinistro.</p>
+        <p class="testimonial-after"><strong>Depois:</strong> descobriu que pagava no 80º percentil. Portou com 30% de economia.</p>
+        <span class="testimonial-result">− 30% no prêmio</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" aria-labelledby="faq-title">
+  <div class="section-inner">
+    <h2 class="section-title" id="faq-title">Perguntas que a gente sempre escuta</h2>
+    <div class="faq-list" id="faq-list" role="list">
+      <!-- FAQ items injected by React -->
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final" aria-labelledby="cta-final-title">
+  <div class="section-inner">
+    <h2 class="section-title" id="cta-final-title">Quer saber quanto você está perdendo?</h2>
+    <p class="cta-final-sub">Em 30 minutos você descobre se sua apólice está te custando mais do que devia. É de graça, sem compromisso.</p>
+    <a href="https://wa.me/5511999999999?text=Oi%2C%20vim%20do%20site%20e%20quero%20auditoria%20da%20minha%20ap%C3%B3lice%20de%20auto"
+       class="btn-whatsapp-dark"
+       target="_blank"
+       rel="noopener"
+       id="cta-final"
+       aria-label="Mandar minha apólice agora via WhatsApp">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M10 1.5C5.306 1.5 1.5 5.306 1.5 10c0 1.5.398 2.908 1.093 4.124L1.5 18.5l4.5-1.082A8.462 8.462 0 0010 18.5c4.694 0 8.5-3.806 8.5-8.5S14.694 1.5 10 1.5z" fill="#fff" fill-opacity="0.2" stroke="#fff" stroke-width="1.2"/>
+        <path d="M7.5 7c-.2.4-.4 1.1.3 1.8l.2.2c.5.5 1.1 1.2 1.6 1.5.5.3 1.2.7 1.6.8l.2.1c.9.3 1.4-.1 1.7-.4l.2-.2c.3-.3.3-.8 0-1.1l-1-.9c-.3-.3-.7-.3-1 0l-.2.2c-.1.1-.3.1-.4 0C9.7 8.5 9 7.8 8.8 7.6c-.1-.1-.1-.3 0-.4l.2-.2c.3-.3.3-.7 0-1l-.9-1C7.8 6.7 7.3 6.7 7 7l-.2.2-.3-.2z" fill="#fff"/>
+      </svg>
+      Mandar minha apólice agora →
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="section-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-col-title">Paridade</div>
+        <p class="footer-col-text">A Paridade nasceu da observação de que o segurado brasileiro raramente tem acesso a uma análise técnica e independente da própria apólice. Reunimos profissionais vinculados a universidades públicas brasileiras e tecnologia atuarial própria para mudar isso. Tudo em conformidade com a SUSEP.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Contato</div>
+        <a href="https://wa.me/5511999999999" class="footer-link" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:contato@paridade.com.br" class="footer-link">contato@paridade.com.br</a>
+      </div>
+      <div>
+        <div class="footer-col-title">Legal</div>
+        <a href="privacidade.html" class="footer-link">Política de Privacidade</a>
+        <a href="termos.html" class="footer-link">Termos de Uso</a>
+      </div>
+      <div>
+        <div class="footer-col-title">Conformidade</div>
+        <p class="footer-col-text">Em conformidade com a LGPD e SUSEP.<br/>CNPJ: [a inserir]</p>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Paridade. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script type="text/babel">
+// ── All React code in one script to avoid load-order issues ─────────────────
+(function() {
+  const { useState, useEffect, useRef, useCallback } = React;
+
+  // ── DIAGNOSES CAROUSEL ──────────────────────────────────────────────────
+  const DIAGNOSES = [
+    {
+      id: 'caso-rafael',
+      tabLabel: 'Caso A',
+      score: 48,
+      severity: 'baixo',
+      profile: 'Auto · sedan 2022 · CLT, capital SP',
+      summary: 'Cobertura subdimensionada para o perfil. Prêmio acima da mediana para o mesmo veículo na mesma região, na mesma seguradora.',
+      positives: [
+        'Assistência 24h ativa, sem custo adicional',
+        'Cobertura para vidros e retrovisores incluída'
+      ],
+      alerts: [
+        'Cobertura de terceiros em R$ 50 mil (recomendado: R$ 200 mil)',
+        'Sem cobertura para danos morais — exposição alta para perfil CLT',
+        'Prêmio 22% acima da mediana de mercado para perfil idêntico'
+      ],
+      recommendation: 'Renegociar com a seguradora atual ou portar. Estimativa de economia de R$ 980/ano com cobertura adequada.'
+    },
+    {
+      id: 'caso-mariana',
+      tabLabel: 'Caso B',
+      score: 82,
+      severity: 'bom',
+      profile: 'Auto · SUV 2023 · empresária, ABC paulista',
+      summary: 'Apólice tecnicamente bem desenhada. Coberturas dimensionadas ao perfil de risco. Prêmio compatível com a mediana de mercado.',
+      positives: [
+        'Cobertura de terceiros em R$ 500 mil — adequada ao patrimônio',
+        'Carro reserva em todos os tipos de sinistro',
+        'Prêmio dentro da banda mediana do mercado'
+      ],
+      alerts: [
+        'Franquia obrigatória em colisão (50% da reduzida) pode ser renegociada na renovação'
+      ],
+      recommendation: 'Manter a apólice atual. Recotar 60 dias antes da renovação para manter a parametrização eficiente.'
+    },
+    {
+      id: 'caso-bruno',
+      tabLabel: 'Caso C',
+      score: 35,
+      severity: 'critico',
+      profile: 'Auto · hatch 2018 · CLT, interior SP',
+      summary: 'Apólice com cláusulas restritivas relevantes e cobertura insuficiente para o uso declarado. Risco elevado de negativa em sinistro.',
+      positives: [
+        'Cobertura para roubo e furto incluída'
+      ],
+      alerts: [
+        'Cláusula de uso restrito a 5.000 km/mês — uso real do segurado supera o limite',
+        'Sem cobertura para danos materiais a terceiros (apenas corporais)',
+        'Franquia normal de 8% do valor do veículo — acima da prática de mercado',
+        'Assistência 24h limitada a 80 km do município de residência'
+      ],
+      recommendation: 'Portar com urgência. A apólice atual tem alta probabilidade de negar cobertura no perfil de uso real do segurado.'
+    }
+  ];
+
+  function severityColor(sev) {
+    if (sev === 'bom') return '#18A058';
+    if (sev === 'critico') return '#C0392B';
+    return '#E07B39';
+  }
+  function severityLabel(sev) {
+    if (sev === 'bom') return 'Apólice saudável';
+    if (sev === 'critico') return 'Risco crítico';
+    return 'Atenção necessária';
+  }
+
+  function DiagnosisCard({ d }) {
+    const color = severityColor(d.severity);
+    return (
+      <div className="whatsapp-mock" key={d.id}>
+        <div className="wapp-header">
+          <div className="wapp-avatar">P</div>
+          <div>
+            <div className="wapp-name">Paridade · Diagnóstico</div>
+            <div className="wapp-status">{d.profile}</div>
+          </div>
+        </div>
+        <div className="wapp-body">
+          <div className="wapp-bubble">
+            <div className="wapp-bubble-label">DIAGNÓSTICO TÉCNICO</div>
+            <div className="diag-score-row">
+              <div className="diag-score-num" style={{ color }}>{d.score}</div>
+              <div className="diag-score-info">
+                <span className="diag-score-tag" style={{ background: `${color}1F`, color }}>{severityLabel(d.severity)}</span>
+                <span className="diag-score-desc">Score técnico de 0 a 100, baseado em cobertura, preço e cláusulas.</span>
+              </div>
+            </div>
+            <div className="diag-summary">{d.summary}</div>
+            {d.positives.length > 0 && (
+              <React.Fragment>
+                <div className="diag-list-title pos">Pontos positivos</div>
+                <div className="diag-list">
+                  {d.positives.map((p, i) => (
+                    <div className="diag-item" key={i}>
+                      <svg className="diag-icon" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                        <path d="M3 7.5l2.5 2.5L11 4" stroke="#18A058" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                      </svg>
+                      <span>{p}</span>
+                    </div>
+                  ))}
+                </div>
+              </React.Fragment>
+            )}
+            {d.alerts.length > 0 && (
+              <React.Fragment>
+                <div className="diag-list-title neg" style={{ color }}>Pontos de atenção</div>
+                <div className="diag-list">
+                  {d.alerts.map((a, i) => (
+                    <div className="diag-item" key={i}>
+                      <svg className="diag-icon" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                        <path d="M7 2l5.5 9.5h-11L7 2z" stroke={color} strokeWidth="1.4" strokeLinejoin="round"/>
+                        <path d="M7 6v3" stroke={color} strokeWidth="1.4" strokeLinecap="round"/>
+                        <circle cx="7" cy="10.5" r="0.6" fill={color}/>
+                      </svg>
+                      <span>{a}</span>
+                    </div>
+                  ))}
+                </div>
+              </React.Fragment>
+            )}
+            <div className="diag-rec">
+              <strong>Recomendação:</strong> {d.recommendation}
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  function Diagnoses() {
+    return (
+      <div className="diagnoses-stack">
+        {DIAGNOSES.map((d) => (
+          <div className="diagnosis-item" key={d.id}>
+            <div className="diagnosis-meta">
+              <span className="diagnosis-meta-tag" style={{ background: `${severityColor(d.severity)}1F`, color: severityColor(d.severity) }}>
+                {severityLabel(d.severity)}
+              </span>
+              <span className="diagnosis-meta-profile">{d.profile}</span>
+            </div>
+            <DiagnosisCard d={d} />
+          </div>
+        ))}
+      </div>
+    );
+  }
+
+  // ── FAQ ──────────────────────────────────────────────────────────────────
+  const FAQ_ITEMS = [
+    { q: "É realmente gratuito? Onde está a pegadinha?", a: "Não tem pegadinha. A auditoria é 100% gratuita. A Paridade ganha comissão se você decidir portar pra outra seguradora — e essa comissão é paga pela seguradora, não por você. Se você decidir manter, ótimo. Continua de graça." },
+    { q: "Preciso ter o PDF da apólice?", a: "Não necessariamente. Pode mandar foto do contrato, foto da tela do app da seguradora, ou simplesmente o próprio PDF. A gente trabalha com o que você tiver à mão." },
+    { q: "Como meus dados são tratados?", a: "Seguimos a LGPD à risca. Seus dados são usados exclusivamente para a análise da apólice. Documentos originais ficam armazenados por no máximo 90 dias e depois são deletados. Não vendemos dados, não compartilhamos com terceiros, não fazemos remarketing agressivo." },
+    { q: "Vocês emitem a apólice?", a: "Sim. Trabalhamos vinculados a uma corretora em conformidade com a SUSEP, o que nos permite emitir apólices em todas as seguradoras integradas. Você não precisa lidar com burocracia — a gente cuida da emissão e do cancelamento da apólice antiga." },
+    { q: "Por que vocês são diferentes de uma corretora tradicional?", a: "Corretor tradicional é remunerado por relacionamento com a seguradora. Quanto mais ele coloca em uma específica, mais bônus ele recebe. A Paridade opera via software, com equipe atuarial, e por isso pode recomendar a opção que de fato faz sentido pra você." },
+    { q: "Quanto vou economizar?", a: "Depende do seu perfil. Em média, clientes que portam economizam entre R$ 800 e R$ 1.800/ano em seguro auto. Casos extremos chegam a R$ 3.000+. A auditoria já vai te dizer se há economia possível antes de qualquer decisão." },
+    { q: "E se eu não quiser trocar de seguradora?", a: "Sem problema. A auditoria continua gratuita. Inclusive, em alguns casos a recomendação é manter — quando sua apólice está bem precificada e bem desenhada. A gente também te dá um script pronto pra negociar desconto na renovação com a sua seguradora atual." },
+    { q: "Quanto tempo demora pra eu receber o diagnóstico?", a: "Em média 30 minutos no horário comercial. Em horário de pico pode levar até 2 horas. Fora do horário comercial, primeira hora útil do dia seguinte." },
+    { q: "Vocês fazem auditoria de outros tipos de seguro além de auto?", a: "No momento estamos focados em seguro auto, que é onde temos mais profundidade. Mas se você tiver seguro de vida, residencial ou empresarial, pode mandar também — fazemos uma análise inicial e te orientamos." }
+  ];
+
+  function FAQItem({ item, idx }) {
+    const [open, setOpen] = useState(false);
+    const answerId = `faq-answer-${idx}`;
+    const btnId = `faq-btn-${idx}`;
+    return (
+      <div className="faq-item" role="listitem">
+        <button className="faq-question" id={btnId} aria-expanded={open} aria-controls={answerId} onClick={() => setOpen(o => !o)}>
+          {item.q}
+          <svg className="faq-chevron" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4 7l5 5 5-5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"/>
+          </svg>
+        </button>
+        <div className={`faq-answer${open ? " open" : ""}`} id={answerId} role="region" aria-labelledby={btnId}>
+          <div className="faq-answer-inner">{item.a}</div>
+        </div>
+      </div>
+    );
+  }
+
+  function FAQ() {
+    return (
+      <React.Fragment>
+        {FAQ_ITEMS.map((item, idx) => <FAQItem key={idx} item={item} idx={idx} />)}
+      </React.Fragment>
+    );
+  }
+
+  // ── Tweaks panel (inlined) ───────────────────────────────────────────────
+  const TWEAKS_CSS = `
+    .twk-panel{position:fixed;right:16px;bottom:16px;z-index:2147483646;width:280px;
+      max-height:calc(100vh - 32px);display:flex;flex-direction:column;
+      background:rgba(250,249,247,.88);color:#29261b;
+      -webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);
+      border:.5px solid rgba(255,255,255,.6);border-radius:14px;
+      box-shadow:0 12px 40px rgba(0,0,0,.18);font:11.5px/1.4 ui-sans-serif,system-ui,sans-serif;overflow:hidden}
+    .twk-hd{display:flex;align-items:center;justify-content:space-between;padding:10px 8px 10px 14px;cursor:move;user-select:none}
+    .twk-hd b{font-size:12px;font-weight:600}
+    .twk-x{appearance:none;border:0;background:transparent;color:rgba(41,38,27,.55);width:22px;height:22px;border-radius:6px;cursor:pointer;font-size:13px}
+    .twk-x:hover{background:rgba(0,0,0,.06);color:#29261b}
+    .twk-body{padding:2px 14px 14px;display:flex;flex-direction:column;gap:10px;overflow-y:auto}
+    .twk-sect{font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(41,38,27,.45);padding:10px 0 0}
+    .twk-row{display:flex;flex-direction:column;gap:5px}
+    .twk-row-h{flex-direction:row;align-items:center;justify-content:space-between;gap:10px}
+    .twk-lbl{display:flex;justify-content:space-between;color:rgba(41,38,27,.72);font-weight:500}
+    .twk-field{appearance:none;width:100%;height:26px;padding:0 8px;border:.5px solid rgba(0,0,0,.1);border-radius:7px;background:rgba(255,255,255,.6);color:inherit;font:inherit;outline:none}
+    .twk-field:focus{border-color:rgba(0,0,0,.25)}
+    .twk-toggle{position:relative;width:32px;height:18px;border:0;border-radius:999px;background:rgba(0,0,0,.15);transition:background .15s;cursor:pointer;padding:0}
+    .twk-toggle[data-on="1"]{background:#34c759}
+    .twk-toggle i{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
+    .twk-toggle[data-on="1"] i{transform:translateX(14px)}
+    .twk-seg{position:relative;display:flex;padding:2px;border-radius:8px;background:rgba(0,0,0,.06)}
+    .twk-seg-thumb{position:absolute;top:2px;bottom:2px;border-radius:6px;background:rgba(255,255,255,.9);box-shadow:0 1px 2px rgba(0,0,0,.12);transition:left .15s,width .15s}
+    .twk-seg button{position:relative;z-index:1;flex:1;border:0;background:transparent;color:inherit;font:inherit;font-weight:500;min-height:22px;border-radius:6px;cursor:pointer;padding:4px 6px}
+    .twk-swatch{appearance:none;-webkit-appearance:none;width:56px;height:22px;border:.5px solid rgba(0,0,0,.1);border-radius:6px;padding:0;cursor:pointer;background:transparent;flex-shrink:0}
+    .twk-swatch::-webkit-color-swatch-wrapper{padding:0}
+    .twk-swatch::-webkit-color-swatch{border:0;border-radius:5.5px}
+    .twk-swatch::-moz-color-swatch{border:0;border-radius:5.5px}
+  `;
+
+  function TweakSection({ title, children }) {
+    return (
+      <React.Fragment>
+        <div className="twk-sect">{title}</div>
+        {children}
+      </React.Fragment>
+    );
+  }
+
+  function TweakText({ label, value, onChange }) {
+    return (
+      <div className="twk-row">
+        <div className="twk-lbl"><span>{label}</span></div>
+        <input className="twk-field" type="text" value={value} onChange={e => onChange(e.target.value)} />
+      </div>
+    );
+  }
+
+  function TweakToggle({ label, value, onChange }) {
+    return (
+      <div className="twk-row twk-row-h">
+        <div className="twk-lbl"><span>{label}</span></div>
+        <button type="button" className="twk-toggle" data-on={value ? '1' : '0'}
+                role="switch" aria-checked={!!value} onClick={() => onChange(!value)}><i /></button>
+      </div>
+    );
+  }
+
+  function TweakRadio({ label, value, options, onChange }) {
+    const opts = options.map(o => typeof o === 'object' ? o : { value: o, label: o });
+    const idx = Math.max(0, opts.findIndex(o => o.value === value));
+    const n = opts.length;
+    return (
+      <div className="twk-row">
+        <div className="twk-lbl"><span>{label}</span></div>
+        <div className="twk-seg" role="radiogroup">
+          <div className="twk-seg-thumb" style={{ left: `calc(2px + ${idx} * (100% - 4px) / ${n})`, width: `calc((100% - 4px) / ${n})` }} />
+          {opts.map(o => (
+            <button key={o.value} type="button" role="radio" aria-checked={o.value === value} onClick={() => onChange(o.value)}>{o.label}</button>
+          ))}
+        </div>
+      </div>
+    );
+  }
+
+  function TweakColor({ label, value, onChange }) {
+    return (
+      <div className="twk-row twk-row-h">
+        <div className="twk-lbl"><span>{label}</span></div>
+        <input type="color" className="twk-swatch" value={value} onChange={e => onChange(e.target.value)} />
+      </div>
+    );
+  }
+
+  function TweaksPanel({ children, tweaks, setTweak }) {
+    const [open, setOpen] = useState(false);
+    const dragRef = useRef(null);
+    const offsetRef = useRef({ x: 16, y: 16 });
+
+    const clamp = useCallback(() => {
+      const p = dragRef.current;
+      if (!p) return;
+      const maxR = Math.max(16, window.innerWidth - p.offsetWidth - 16);
+      const maxB = Math.max(16, window.innerHeight - p.offsetHeight - 16);
+      offsetRef.current = {
+        x: Math.min(maxR, Math.max(16, offsetRef.current.x)),
+        y: Math.min(maxB, Math.max(16, offsetRef.current.y))
+      };
+      p.style.right = offsetRef.current.x + 'px';
+      p.style.bottom = offsetRef.current.y + 'px';
+    }, []);
+
+    useEffect(() => {
+      const onMsg = e => {
+        if (e?.data?.type === '__activate_edit_mode') setOpen(true);
+        else if (e?.data?.type === '__deactivate_edit_mode') setOpen(false);
+      };
+      window.addEventListener('message', onMsg);
+      window.parent.postMessage({ type: '__edit_mode_available' }, '*');
+      return () => window.removeEventListener('message', onMsg);
+    }, []);
+
+    useEffect(() => { if (open) clamp(); }, [open]);
+
+    const onDragStart = e => {
+      const p = dragRef.current;
+      if (!p) return;
+      const r = p.getBoundingClientRect();
+      const sx = e.clientX, sy = e.clientY;
+      const startR = window.innerWidth - r.right, startB = window.innerHeight - r.bottom;
+      const move = ev => {
+        offsetRef.current = { x: startR - (ev.clientX - sx), y: startB - (ev.clientY - sy) };
+        clamp();
+      };
+      const up = () => { window.removeEventListener('mousemove', move); window.removeEventListener('mouseup', up); };
+      window.addEventListener('mousemove', move);
+      window.addEventListener('mouseup', up);
+    };
+
+    const dismiss = () => { setOpen(false); window.parent.postMessage({ type: '__edit_mode_dismissed' }, '*'); };
+
+    if (!open) return null;
+    return (
+      <React.Fragment>
+        <style>{TWEAKS_CSS}</style>
+        <div ref={dragRef} className="twk-panel" style={{ right: offsetRef.current.x, bottom: offsetRef.current.y }}>
+          <div className="twk-hd" onMouseDown={onDragStart}>
+            <b>Tweaks</b>
+            <button className="twk-x" onMouseDown={e => e.stopPropagation()} onClick={dismiss}>✕</button>
+          </div>
+          <div className="twk-body">{children}</div>
+        </div>
+      </React.Fragment>
+    );
+  }
+
+  // ── Root App ──────────────────────────────────────────────────────────────
+  const TWEAK_DEFAULS = /*EDITMODE-BEGIN*/{
+    "ctaText": "Auditar minha apólice grátis",
+    "showStats": true,
+    "heroSize": "full",
+    "accentColor": "#D4A84A"
+  }/*EDITMODE-END*/;
+
+  function App() {
+    const [tweaks, setTweakState] = useState(TWEAK_DEFAULS);
+    const setTweak = useCallback((key, val) => {
+      const edits = typeof key === 'object' ? key : { [key]: val };
+      setTweakState(prev => ({ ...prev, ...edits }));
+      window.parent.postMessage({ type: '__edit_mode_set_keys', edits }, '*');
+    }, []);
+
+    useEffect(() => {
+      const stats = document.querySelector('.hero-stats');
+      if (stats) stats.style.display = tweaks.showStats ? '' : 'none';
+    }, [tweaks.showStats]);
+
+    useEffect(() => {
+      const hero = document.querySelector('.hero');
+      if (hero) hero.style.minHeight = tweaks.heroSize === 'compact' ? '80vh' : '100vh';
+    }, [tweaks.heroSize]);
+
+    useEffect(() => {
+      document.documentElement.style.setProperty('--gold', tweaks.accentColor);
+    }, [tweaks.accentColor]);
+
+    // Mount FAQ into its static container
+    useEffect(() => {
+      const el = document.getElementById('faq-list');
+      if (el && !el._faqMounted) {
+        el._faqMounted = true;
+        ReactDOM.createRoot(el).render(<FAQ />);
+      }
+      const dx = document.getElementById('diagnoses-root');
+      if (dx && !dx._diagMounted) {
+        dx._diagMounted = true;
+        ReactDOM.createRoot(dx).render(<Diagnoses />);
+      }
+    }, []);
+
+    return (
+      <TweaksPanel tweaks={tweaks} setTweak={setTweak}>
+        <TweakSection title="Call to Action">
+          <TweakText label="Texto do CTA" value={tweaks.ctaText} onChange={v => setTweak('ctaText', v)} />
+          <TweakColor label="Cor de destaque" value={tweaks.accentColor} onChange={v => setTweak('accentColor', v)} />
+        </TweakSection>
+        <TweakSection title="Hero">
+          <TweakToggle label="Mostrar estatísticas" value={tweaks.showStats} onChange={v => setTweak('showStats', v)} />
+          <TweakRadio
+            label="Altura do hero"
+            value={tweaks.heroSize}
+            options={[{ label: 'Tela cheia', value: 'full' }, { label: 'Compacto', value: 'compact' }]}
+            onChange={v => setTweak('heroSize', v)}
+          />
+        </TweakSection>
+      </TweaksPanel>
+    );
+  }
+
+  ReactDOM.createRoot(document.getElementById('app-root')).render(<App />);
+})();
+</script>
+
+<div id="app-root" style="position:fixed;bottom:0;right:0;z-index:9999;pointer-events:none;"></div>
+
+<!-- WhatsApp click tracking -->
+<script>
+(function() {
+  function fireClickWhatsapp(id) {
+    // GA4 event
+    if (typeof gtag === 'function') {
+      gtag('event', 'click_whatsapp', { button_id: id });
+    }
+    // Meta Pixel event
+    if (typeof fbq === 'function') {
+      fbq('track', 'Contact', { button_id: id });
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    ['cta-hero', 'cta-how', 'cta-diag', 'cta-final'].forEach(function(id) {
+      var el = document.getElementById(id);
+      if (el) {
+        el.addEventListener('click', function() {
+          fireClickWhatsapp(id);
+        });
+      }
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

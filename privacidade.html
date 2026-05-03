@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Paridade</title>
+  <meta name="description" content="Política de Privacidade da Paridade. Como tratamos seus dados em conformidade com a LGPD." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0A1F3D;
+      --gold: #D4A84A;
+      --white: #FFFFFF;
+      --blue-light: #B5D4F4;
+      --gray-bg: #F5F7FA;
+      --navy-dark: #061429;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--navy);
+      background: var(--white);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 32px;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #E8ECF2;
+    }
+    .logo {
+      font-family: 'Fraunces', serif;
+      font-size: 22px;
+      font-weight: 500;
+      color: var(--navy);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+    .header-back {
+      font-size: 13px;
+      color: var(--navy);
+      opacity: 0.7;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .header-back:hover { opacity: 1; }
+
+    .doc {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 32px 96px;
+    }
+    .doc-eyebrow {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--gold);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .doc h1 {
+      font-family: 'Fraunces', serif;
+      font-weight: 500;
+      font-size: clamp(36px, 5vw, 52px);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+    .doc-meta {
+      font-size: 13px;
+      color: var(--navy);
+      opacity: 0.6;
+      margin-bottom: 48px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #E8ECF2;
+    }
+    .doc h2 {
+      font-family: 'Fraunces', serif;
+      font-weight: 500;
+      font-size: 26px;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      color: var(--navy);
+      margin: 56px 0 16px;
+    }
+    .doc h3 {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: -0.005em;
+      color: var(--navy);
+      margin: 32px 0 12px;
+    }
+    .doc p, .doc li {
+      font-size: 16px;
+      color: var(--navy);
+      opacity: 0.85;
+      margin-bottom: 14px;
+    }
+    .doc ul, .doc ol {
+      padding-left: 22px;
+      margin-bottom: 18px;
+    }
+    .doc li { margin-bottom: 8px; }
+    .doc strong { font-weight: 600; opacity: 1; }
+    .doc-callout {
+      background: var(--gray-bg);
+      border-left: 3px solid var(--gold);
+      padding: 18px 22px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0 28px;
+    }
+    .doc-callout p { margin-bottom: 0; font-size: 14px; }
+    .doc-toc {
+      background: var(--gray-bg);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 48px;
+    }
+    .doc-toc-title {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy);
+      opacity: 0.55;
+      margin-bottom: 12px;
+    }
+    .doc-toc ol {
+      padding-left: 18px;
+      margin-bottom: 0;
+      counter-reset: toc;
+    }
+    .doc-toc li {
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+    .doc-toc a {
+      color: var(--navy);
+      text-decoration: none;
+      opacity: 0.85;
+    }
+    .doc-toc a:hover { opacity: 1; text-decoration: underline; }
+
+    .footer {
+      background: var(--navy-dark);
+      color: var(--blue-light);
+      padding: 32px 32px;
+      text-align: center;
+      font-size: 13px;
+      opacity: 0.85;
+    }
+    .footer a { color: var(--gold); text-decoration: none; margin: 0 10px; }
+    .footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .doc { padding: 40px 22px 72px; }
+      .site-header { padding: 14px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Paridade</a>
+    <a href="index.html" class="header-back">← Voltar</a>
+  </header>
+
+  <main class="doc">
+    <div class="doc-eyebrow">Documento legal</div>
+    <h1>Política de Privacidade</h1>
+    <p class="doc-meta">Última atualização: 1º de maio de 2026</p>
+
+    <div class="doc-callout">
+      <p>Esta Política descreve como a <strong>Paridade</strong> coleta, utiliza, armazena e compartilha dados pessoais de pessoas que utilizam o serviço de auditoria técnica de apólices de seguros, em conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD) e com a regulamentação da Superintendência de Seguros Privados (SUSEP).</p>
+    </div>
+
+    <div class="doc-toc">
+      <div class="doc-toc-title">Índice</div>
+      <ol>
+        <li><a href="#s1">Quem somos</a></li>
+        <li><a href="#s2">Quais dados coletamos</a></li>
+        <li><a href="#s3">Para que utilizamos seus dados</a></li>
+        <li><a href="#s4">Bases legais</a></li>
+        <li><a href="#s5">Compartilhamento de dados</a></li>
+        <li><a href="#s6">Armazenamento e prazo de retenção</a></li>
+        <li><a href="#s7">Segurança da informação</a></li>
+        <li><a href="#s8">Seus direitos como titular</a></li>
+        <li><a href="#s9">Cookies e tecnologias similares</a></li>
+        <li><a href="#s10">Crianças e adolescentes</a></li>
+        <li><a href="#s11">Alterações desta Política</a></li>
+        <li><a href="#s12">Contato e Encarregado de Dados (DPO)</a></li>
+      </ol>
+    </div>
+
+    <h2 id="s1">1. Quem somos</h2>
+    <p>A Paridade é uma plataforma de auditoria técnica de apólices de seguros, operada por profissionais vinculados a universidades públicas brasileiras com tecnologia atuarial proprietária. Atuamos vinculados a corretora de seguros em conformidade com a SUSEP, sendo essa corretora responsável pela emissão de apólices nas seguradoras integradas.</p>
+    <p>Para fins desta Política, a <strong>Paridade</strong> é a Controladora dos dados pessoais coletados em seus canais de atendimento (incluindo WhatsApp e site).</p>
+
+    <h2 id="s2">2. Quais dados coletamos</h2>
+    <h3>2.1 Dados fornecidos por você</h3>
+    <ul>
+      <li><strong>Dados de identificação:</strong> nome, telefone, e-mail.</li>
+      <li><strong>Documento da apólice:</strong> PDF, fotografia ou screenshot do contrato de seguro, que pode conter dados como CPF, número da apólice, dados do bem segurado (placa, modelo, endereço), coberturas, franquias, prêmio e dados do segurado.</li>
+      <li><strong>Informações complementares:</strong> dados de perfil que você opte por compartilhar para refinar a análise (ex.: uso do veículo, composição familiar, patrimônio).</li>
+    </ul>
+    <h3>2.2 Dados coletados automaticamente</h3>
+    <ul>
+      <li><strong>Dados de navegação:</strong> endereço IP, tipo de dispositivo, navegador, páginas visitadas, tempo de permanência.</li>
+      <li><strong>Dados de interação:</strong> mensagens trocadas pelo WhatsApp com a Paridade, registros de cliques em CTAs e formulários.</li>
+    </ul>
+
+    <h2 id="s3">3. Para que utilizamos seus dados</h2>
+    <ul>
+      <li>Realizar a análise técnica e atuarial da sua apólice.</li>
+      <li>Comparar sua apólice com a base de mercado e gerar o diagnóstico (score, pontos positivos e de atenção, recomendação).</li>
+      <li>Cotar, comparar e, mediante sua autorização, emitir nova apólice junto a seguradoras parceiras.</li>
+      <li>Atender solicitações de suporte e cumprir obrigações legais e regulatórias (LGPD, SUSEP, Receita Federal).</li>
+      <li>Aprimorar nossos modelos atuariais e a qualidade do serviço, sempre por meio de dados anonimizados ou agregados.</li>
+    </ul>
+
+    <h2 id="s4">4. Bases legais</h2>
+    <p>Tratamos seus dados pessoais com base nas seguintes hipóteses legais previstas no art. 7º da LGPD:</p>
+    <ul>
+      <li><strong>Execução de contrato</strong> ou de procedimentos preliminares relacionados à auditoria, cotação e emissão de apólices a seu pedido.</li>
+      <li><strong>Cumprimento de obrigação legal ou regulatória</strong>, especialmente perante a SUSEP.</li>
+      <li><strong>Consentimento</strong>, quando aplicável, especialmente para envio de comunicações de marketing direto.</li>
+      <li><strong>Legítimo interesse</strong>, para prevenção de fraudes, segurança da informação e melhoria de produto, sempre respeitando seus direitos fundamentais.</li>
+    </ul>
+
+    <h2 id="s5">5. Compartilhamento de dados</h2>
+    <p>A Paridade <strong>não vende seus dados pessoais</strong>. Podemos compartilhá-los nas seguintes situações:</p>
+    <ul>
+      <li><strong>Seguradoras parceiras:</strong> apenas mediante sua solicitação expressa de cotação ou emissão, e estritamente nos limites necessários para a operação.</li>
+      <li><strong>Operadores e fornecedores:</strong> serviços de armazenamento em nuvem, comunicação (WhatsApp, e-mail), antifraude e analytics, sempre sob contrato e obrigação de confidencialidade.</li>
+      <li><strong>Autoridades competentes:</strong> mediante requisição judicial ou administrativa fundamentada, ou em cumprimento de obrigação legal.</li>
+    </ul>
+
+    <h2 id="s6">6. Armazenamento e prazo de retenção</h2>
+    <p>Documentos originais (PDFs, fotos de apólice) são armazenados por <strong>até 90 dias</strong> após a conclusão da auditoria e, em seguida, deletados em definitivo.</p>
+    <p>Dados de identificação e de transação podem ser retidos por prazos superiores quando exigidos por lei ou pela SUSEP, ou para o exercício regular de direitos pela Paridade, observados os prazos prescricionais aplicáveis.</p>
+    <p>Os servidores estão localizados no Brasil e em provedores de nuvem com cláusulas contratuais que asseguram o nível de proteção exigido pela LGPD.</p>
+
+    <h2 id="s7">7. Segurança da informação</h2>
+    <p>Adotamos medidas técnicas e organizacionais para proteger seus dados, incluindo: criptografia em trânsito (TLS) e em repouso, controle de acesso baseado em função, registro de logs, segregação de ambientes e revisões periódicas de segurança. Apesar de todos os esforços, nenhum sistema é 100% seguro — em caso de incidente, comunicaremos os titulares e a ANPD nos prazos exigidos por lei.</p>
+
+    <h2 id="s8">8. Seus direitos como titular</h2>
+    <p>Você tem direito a, a qualquer momento e gratuitamente:</p>
+    <ul>
+      <li>Confirmar a existência de tratamento de seus dados.</li>
+      <li>Acessar seus dados.</li>
+      <li>Corrigir dados incompletos, inexatos ou desatualizados.</li>
+      <li>Solicitar a anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade.</li>
+      <li>Solicitar a portabilidade dos dados a outro fornecedor de serviço, observada a regulamentação da ANPD.</li>
+      <li>Eliminar dados tratados com base no seu consentimento.</li>
+      <li>Obter informações sobre as entidades públicas e privadas com as quais a Paridade compartilhou seus dados.</li>
+      <li>Revogar o consentimento, quando aplicável.</li>
+      <li>Opor-se a tratamento realizado com base em uma das hipóteses dispensáveis de consentimento.</li>
+    </ul>
+    <p>Para exercer qualquer desses direitos, basta enviar um e-mail para <strong>privacidade@paridade.com.br</strong>.</p>
+
+    <h2 id="s9">9. Cookies e tecnologias similares</h2>
+    <p>Utilizamos cookies estritamente necessários para o funcionamento do site, cookies analíticos para entender o uso (Google Analytics 4) e cookies de marketing (Meta Pixel) para mensurar campanhas. Você pode gerenciar sua preferência de cookies a qualquer momento pelas configurações do seu navegador.</p>
+
+    <h2 id="s10">10. Crianças e adolescentes</h2>
+    <p>O serviço da Paridade é destinado a maiores de 18 anos. Não coletamos intencionalmente dados de crianças ou adolescentes. Caso identifiquemos coleta indevida, eliminaremos os dados em definitivo.</p>
+
+    <h2 id="s11">11. Alterações desta Política</h2>
+    <p>Podemos atualizar esta Política a qualquer momento. A versão mais recente estará sempre disponível nesta página, com indicação da data da última atualização. Alterações materiais serão comunicadas ativamente aos titulares.</p>
+
+    <h2 id="s12">12. Contato e Encarregado de Dados (DPO)</h2>
+    <p>Em caso de dúvidas, solicitações ou reclamações relativas ao tratamento dos seus dados pessoais, você pode entrar em contato pelo e-mail <strong>privacidade@paridade.com.br</strong>. Caso entenda que sua solicitação não foi devidamente atendida, você pode acionar a Autoridade Nacional de Proteção de Dados (ANPD) em <a href="https://www.gov.br/anpd" style="color:var(--navy);text-decoration:underline;">gov.br/anpd</a>.</p>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Paridade · <a href="index.html">Início</a> · <a href="termos.html">Termos de Uso</a></p>
+  </footer>
+</body>
+</html>
